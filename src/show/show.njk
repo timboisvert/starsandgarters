@@ -47,6 +47,7 @@ eleventyComputed:
     showAllEvents: show.showAllEvents,
     nextEventLabel: show.nextEventLabel or "Next Show",
     buttonText: show.buttonText or "Buy Tickets",
+    cocoscout: (cocoscout[show.slug] if (cocoscout and not show.createEventPages and not show.showAllEvents) else null) or null,
     events: showEvents,
     site: {
         url: site.url,
@@ -103,7 +104,36 @@ eleventyComputed:
 
             <p class="font-inter text-2xl text-neutral-300 mb-8">{{ show.tagline }}</p>
 
-            {%- if show.ticketUrl %}
+            {%- set cs = cocoscout[show.slug] if (cocoscout and not show.createEventPages and not show.showAllEvents) else null %}
+            {%- if cs %}
+            {#- Sold on CocoScout: CocoScout's own small cards, drawn in our page with
+                our colors, list the dates and open checkout over the page. The link
+                inside shows until embed.js loads, and stays if it can't. -#}
+            <script src="https://cocoscout.com/tickets/embed.js" async></script>
+            <style>
+                .cs-embed { --cocoscout-radius: 0; font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
+                .cs-embed .cocoscout-single { max-width: none; padding: 1.5rem; gap: .25rem; }
+                .cs-embed .cocoscout-heading { font-weight: 400; font-size: .875rem; letter-spacing: .025em; margin-bottom: .25rem; }
+                .cs-embed .cocoscout-date { font-weight: 400; font-size: 1.125rem; }
+                .cs-embed .cocoscout-single .cocoscout-button { margin-top: .75rem; padding: .75rem 1.5rem; font-size: 1rem; }
+                .cs-embed .cocoscout-button:hover { filter: none; background: #e5e5e5; }
+                .cs-embed .cocoscout-dates { max-width: none; gap: .75rem; }
+                .cs-embed .cocoscout-dates-row { background: #262626; border: 0; padding: 1rem; }
+                .cs-embed .cocoscout-dates-date { color: #fff; }
+                .cs-embed .cocoscout-dates .cocoscout-button { font-weight: 400; font-size: .875rem; padding: .5rem 1rem; }
+                .cs-embed .cocoscout-more { margin-top: 0; }
+            </style>
+            <div class="cs-embed mb-8"
+                data-cocoscout-tickets="{{ cs.org }}" data-event="{{ cs.page }}" data-view="single"
+                data-heading="{{ show.nextEventLabel or 'Next Show' }}" data-label="{{ show.buttonText or 'Buy Tickets' }}"
+                data-background-color="#171717" data-button-color="#ffffff" data-heading-color="#ffffff" data-text-color="#a3a3a3"
+                data-empty-text="">
+                <a href="{{ show.ticketUrl }}" target="_blank" rel="noopener"
+                    class="inline-block bg-white text-black font-inter text-base font-semibold px-6 py-3 hover:bg-neutral-200 transition-colors">
+                    {{ show.buttonText or "Buy Tickets" }}
+                </a>
+            </div>
+            {%- elif show.ticketUrl %}
             <div id="static-ticket-button" class="mb-8">
                 <a href="{{ show.ticketUrl }}" target="_blank" rel="noopener"
                     class="inline-block bg-white text-black font-inter text-base font-semibold px-6 py-3 hover:bg-neutral-200 transition-colors">
@@ -137,10 +167,22 @@ eleventyComputed:
             {%- endif %}
 
             {%- if show.isIndex %}
+            {%- if cs %}
+            <div class="mt-8">
+                <h2 class="font-oswald text-2xl uppercase mb-4">Upcoming Shows</h2>
+                <div class="cs-embed"
+                    data-cocoscout-tickets="{{ cs.org }}" data-event="{{ cs.page }}" data-view="dates"
+                    data-heading="" data-label="Tickets" data-date-style="long" data-limit="12"
+                    data-background-color="#171717" data-button-color="#ffffff" data-heading-color="#ffffff" data-text-color="#a3a3a3"
+                    data-empty-text="No upcoming shows scheduled."></div>
+                <div id="upcoming-events-list" class="space-y-3 mt-3"></div>
+            </div>
+            {%- else %}
             <div id="upcoming-events-section" class="mt-8 hidden">
                 <h2 class="font-oswald text-2xl uppercase mb-4">Upcoming Shows</h2>
                 <div id="upcoming-events-list" class="space-y-3"></div>
             </div>
+            {%- endif %}
             {%- endif %}
         </div>
     </div>
@@ -294,6 +336,19 @@ eleventyComputed:
     // showAllEvents gives every upcoming event its own unlabelled card;
     // otherwise just the next one, labelled.
     const cardEvents = data.showAllEvents ? upcomingEvents : (nextEvent ? [nextEvent] : []);
+
+    // Sold on CocoScout: CocoScout's cards list the dates, so only the poster
+    // swap and the cross-promo cards below come from events.json.
+    if (data.cocoscout) {
+        const leadEvent = cardEvents[0];
+        if (leadEvent && leadEvent.poster && leadEvent.poster !== data.poster) {
+            const posterImg = document.getElementById('show-poster');
+            if (posterImg) posterImg.src = '/posters/' + leadEvent.poster;
+        }
+        const promoList = document.getElementById('upcoming-events-list');
+        if (promoList) promoList.innerHTML = upcomingEvents.filter(e => e.linkUrl).map(renderCrossPromoCard).join('');
+        return;
+    }
 
     if (cardEvents.length) {
         const card = document.getElementById('next-event-card');
