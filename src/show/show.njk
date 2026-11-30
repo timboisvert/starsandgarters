@@ -109,7 +109,7 @@ eleventyComputed:
             {#- Sold on CocoScout: CocoScout's own small cards, drawn in our page with
                 our colors, list the dates and open checkout over the page. The link
                 inside shows until embed.js loads, and stays if it can't. -#}
-            <script src="https://cocoscout.com/tickets/embed.js" async></script>
+            <script src="{{ cocoscoutOrigin }}/tickets/embed.js" async></script>
             <style>
                 .cs-embed { --cocoscout-radius: 0; font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
                 .cs-embed .cocoscout-single { max-width: none; padding: 1.5rem; gap: .25rem; }
