@@ -165,7 +165,7 @@
     },
     {
       "slug": "laugh-along-live",
-      "keepSiteCopy": ["description", "poster"],
+      "keepSiteCopy": ["description"],
       "title": "Laugh-Along, Live!",
       "tagline": "Watch movies with Chicago's funniest comedians",
       "poster": "laughalonglive.png",
@@ -193,7 +193,7 @@
     },
     {
       "slug": "masterminds",
-      "keepSiteCopy": ["description", "poster"],
+      "keepSiteCopy": ["description"],
       "title": "M.A.S.T.E.R.M.I.N.D.S.",
       "tagline": "Back for a second season!",
       "poster": "masterminds.png",
@@ -282,7 +282,6 @@
     },
     {
       "slug": "burly-oke",
-      "keepSiteCopy": ["poster"],
       "title": "Burly-oke!",
       "tagline": "You sing, we dance.",
       "poster": "burlyoke.png",
@@ -579,7 +578,7 @@
     },
     {
       "slug": "mystery-machine",
-      "keepSiteCopy": ["description", "poster"],
+      "keepSiteCopy": ["description"],
       "title": "Mystery Machine",
       "tagline": "A family-friendly improvised whodunit",
       "poster": "mysterymachine.png",
@@ -735,7 +734,6 @@
     },
     {
       "slug": "the-incredibly-serious-stand-up-hour",
-      "keepSiteCopy": ["poster"],
       "title": "The Incredibly Serious Stand Up Hour",
       "tagline": "Cutting-edge comedy. 2/2 doctors recommended.",
       "poster": "incrediblyserious.png",
@@ -1018,7 +1016,6 @@
     },
     {
       "slug": "nye-spectacular-spectacular",
-      "keepSiteCopy": ["poster"],
       "title": "2nd Annual New Year's Eve Spectacular! Spectacular!",
       "tagline": "Chicago's glamorous New Year's Eve party",
       "poster": "nye-2026.png",
