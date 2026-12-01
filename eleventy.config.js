@@ -2,7 +2,6 @@ import sharp from "sharp";
 import { readdirSync, statSync, mkdirSync, existsSync } from "node:fs";
 import path from "node:path";
 import { webpName } from "./lib/posters.js";
-import { refresh as refreshCocoscout } from "./lib/cocoscout.js";
 
 // Full-size posters (2-4 MB each) were burning through Vercel's bandwidth
 // allowance. Instead of passthrough-copying them, convert each to a resized
@@ -48,9 +47,6 @@ async function optimizeImages(outputDir) {
 
 export default function (eleventyConfig) {
     eleventyConfig.on("eleventy.before", async ({ dir }) => {
-        // Start reading CocoScout (show descriptions and posters) while the
-        // site's own images convert; the data files wait for it.
-        refreshCocoscout(dir.output);
         await optimizeImages(dir.output);
     });
 

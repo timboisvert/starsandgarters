@@ -80,7 +80,6 @@ collections:
               - { name: price, label: Price, widget: string, required: false, hint: "e.g. $20, Free" }
               - { name: room, label: Room, widget: select, options: ["Main Stage", "Rouge Room"], required: false }
               - { name: description, label: Description, widget: text, required: false }
-              - { name: keepSiteCopy, label: Keep the site's copy of, widget: select, multiple: true, options: ["description", "tagline", "poster"], required: false, hint: "For a show sold on CocoScout, the site uses CocoScout's description, tagline and poster. Pick any the site should keep its own version of." }
               - { name: isIndex, label: Show on homepage, widget: boolean, required: false, default: false }
               - { name: hideBaseFromHomepage, label: Hide base show from homepage, widget: boolean, required: false, default: false }
               - { name: indexDays, label: Homepage window (days), widget: number, required: false, value_type: int }
