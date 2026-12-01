@@ -36,6 +36,9 @@ Closures) and **Catalog** (Shows).
 
 ### Change a show (ticket link, description, poster)
 - **Catalog → Shows**, pick the show, edit, Save.
+- For a show sold on CocoScout, the description, tagline and poster come from
+  CocoScout. Change them there and the site follows. To have the site keep its
+  own version of one, pick it under **Keep the site's copy of**.
 
 ### Add a brand-new show
 - A new show needs **two** parts:

@@ -11,6 +11,7 @@
     },
     {
       "slug": "inevitable",
+      "keepSiteCopy": ["description"],
       "title": "Inevitable: A new Magic and Mentalism show",
       "tagline": "Chance, Choice, or Fate?",
       "poster": "inevitable.png",
@@ -78,6 +79,7 @@
     },
     {
       "slug": "the-family-game-show-show",
+      "keepSiteCopy": ["description"],
       "title": "The Family Game Show Show",
       "tagline": "Play 70 years of game show challenges... with real prizes!",
       "poster": "thefamilygameshowshow.png",
@@ -163,6 +165,7 @@
     },
     {
       "slug": "laugh-along-live",
+      "keepSiteCopy": ["description", "poster"],
       "title": "Laugh-Along, Live!",
       "tagline": "Watch movies with Chicago's funniest comedians",
       "poster": "laughalonglive.png",
@@ -190,6 +193,7 @@
     },
     {
       "slug": "masterminds",
+      "keepSiteCopy": ["description", "poster"],
       "title": "M.A.S.T.E.R.M.I.N.D.S.",
       "tagline": "Third Thursdays @ 7 PM",
       "poster": "masterminds.png",
@@ -242,6 +246,7 @@
     },
     {
       "slug": "a-witty-ditty-committee",
+      "keepSiteCopy": ["description"],
       "title": "A Witty Ditty Committee Presents... Midsanity",
       "tagline": "Music, Comedy, and Politics",
       "poster": "awittydittycommittee-midsanity.jpg",
@@ -537,6 +542,7 @@
     },
     {
       "slug": "funhaus-dinky-gets-married-to-you-the-audience",
+      "keepSiteCopy": ["description", "poster"],
       "title": "FUNHAÜS: Dinky Gets Married To You, The Audience",
       "tagline": "go fun yourself :^)",
       "poster": "funhaus-dinkygetsmarried.png",
@@ -548,6 +554,7 @@
     },
     {
       "slug": "funhaus-the-great-spirit-of-fun",
+      "keepSiteCopy": ["description"],
       "title": "FUNHAÜS: The Great Spirit of Fun",
       "tagline": "go fun yourself :^)",
       "poster": "funhaus-november.png",
@@ -559,6 +566,7 @@
     },
     {
       "slug": "funhaus-pride-show",
+      "keepSiteCopy": ["description", "poster"],
       "title": "FUNHAÜS: The Pride Show",
       "tagline": "Go Fun Yourself",
       "poster": "funhaus.png",
@@ -570,6 +578,7 @@
     },
     {
       "slug": "mystery-machine",
+      "keepSiteCopy": ["description", "poster"],
       "title": "Mystery Machine",
       "tagline": "A family-friendly improvised whodunit",
       "poster": "mysterymachine.png",
@@ -715,6 +724,7 @@
     },
     {
       "slug": "halloween-2026",
+      "keepSiteCopy": ["description"],
       "title": "Halloween 2026: Werewolves vs. Vampires Creepy Cabaret",
       "tagline": "Seance. Burlesque. Tarot. Bites. Cocktails.",
       "poster": "halloween2026.jpg",
@@ -872,6 +882,7 @@
     },
     {
       "slug": "it-left-the-group-chat-left-on-dead",
+      "keepSiteCopy": ["description"],
       "title": "It Left The Group Chat Presents: The Group Chat Rigs an Election",
       "tagline": "A monthly sketch-variety show",
       "poster": "itleftthegroupchat-rigsanelection.png",
@@ -929,6 +940,7 @@
     },
     {
       "slug": "the-weirdos-show",
+      "keepSiteCopy": ["description"],
       "title": "The Weirdos Show",
       "tagline": "Two immigrants show the weirdest characters",
       "poster": "theweirdosshow.jpg",
@@ -940,6 +952,7 @@
     },
     {
       "slug": "kevin",
+      "keepSiteCopy": ["description"],
       "title": "KEVIN!!!",
       "tagline": "An Improvised Holiday Home Invasion",
       "poster": "kevin.png",
@@ -953,6 +966,7 @@
     },
     {
       "slug": "birds-line-is-it-birdyway",
+      "keepSiteCopy": ["description"],
       "title": "Birds Line Is It Birdyway?",
       "tagline": "An Improv Comedy Showcase",
       "poster": "birdslineisitbirdyway.jpg",
@@ -964,6 +978,7 @@
     },
     {
       "slug": "the-holly-problem",
+      "keepSiteCopy": ["description"],
       "title": "The Holly Problem",
       "tagline": "A Holiday Sketch Show",
       "poster": "thehollyproblem.png",
@@ -988,6 +1003,7 @@
     },
     {
       "slug": "rpg-13",
+      "keepSiteCopy": ["description"],
       "title": "RPG-13",
       "tagline": "A Role Playing & Improv Comedy Show",
       "poster": "rpg13.png",
@@ -1009,6 +1025,7 @@
     },
     {
       "slug": "kid-prov",
+      "keepSiteCopy": ["description"],
       "title": "Kid-Prov! Improv for Kiddos",
       "tagline": "An improv comedy show made just for kiddos!",
       "poster": "kid-prov.png",
