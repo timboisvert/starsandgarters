@@ -932,9 +932,9 @@
     },
     {
       "slug": "the-weirdos-show",
-      "keepSiteCopy": ["poster"],
+      "keepSiteCopy": ["poster", "tagline"],
       "title": "The Weirdos Show",
-      "tagline": "Two immigrants show the weirdest characters",
+      "tagline": "featuring Rod & Clare",
       "poster": "theweirdosshow-december.png",
       "ticketUrl": "https://cocoscout.com/t/VX1R0",
       "buttonText": "Buy Tickets",
