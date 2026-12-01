@@ -1346,6 +1346,11 @@
     },
     {
       "date": "2026-12-02",
+      "time": "7:00 PM",
+      "show": "the-weirdos-show"
+    },
+    {
+      "date": "2026-12-02",
       "time": "8:00 PM",
       "show": "burly-oke"
     },
@@ -1421,6 +1426,11 @@
       "date": "2026-12-06",
       "time": "4:00 PM",
       "show": "kevin"
+    },
+    {
+      "date": "2026-12-09",
+      "time": "7:00 PM",
+      "show": "the-weirdos-show"
     },
     {
       "date": "2026-12-10",
