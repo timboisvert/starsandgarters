@@ -26,6 +26,19 @@ build. CocoScout starts that build itself (its `production.changed` webhook
 points at a Vercel deploy hook).
 
 The copy in `shows.json` is the fallback: it is used when CocoScout has nothing
-for a field or can't be reached, and for any field listed in the show's
-`keepSiteCopy`, e.g. `"keepSiteCopy": ["description", "poster"]`. See
-`lib/cocoscout.js`.
+for a field, and for any field listed in the show's `keepSiteCopy`, e.g.
+`"keepSiteCopy": ["description", "poster"]`. See `lib/cocoscout.js`.
+
+If CocoScout can't be read at all (it is down, times out, or says too many
+requests), the build stops and the last good site stays up. A brief hiccup is
+retried first, and "too many requests" waits for CocoScout's limit to reset
+(up to five minutes). To publish anyway with the site's own copy, set
+`COCOSCOUT_OPTIONAL=1` for that build. `npm run dev` never stops for this.
+
+Every build publishes what it read at `/cocoscout-sync.json`: how many shows
+link to CocoScout, how many followed it, and why any did not.
+
+CocoScout allows one address 300 requests every five minutes and a build
+makes about 70, so don't run builds against the live CocoScout over and over
+from one place. `COCOSCOUT_ORIGIN=http://localhost:3000` builds against a
+local one.

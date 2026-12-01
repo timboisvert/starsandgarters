@@ -47,13 +47,16 @@ async function optimizeImages(outputDir) {
 }
 
 export default function (eleventyConfig) {
-    eleventyConfig.on("eleventy.before", async ({ dir }) => {
+    eleventyConfig.on("eleventy.before", async ({ dir, runMode }) => {
         // Read CocoScout (show descriptions and posters) before converting the
         // site's own images, never alongside. A fresh build converts about a
         // hundred posters at once, which fills Node's worker threads; on
         // Vercel's build machine the CocoScout requests then waited behind
         // them past their timeout and every show fell back to the site's copy.
-        await refreshCocoscout(dir.output);
+        //
+        // A build stops when it can't read CocoScout, so the last good site
+        // stays up. The dev server keeps going on the site's own copy.
+        await refreshCocoscout(dir.output, { optional: runMode !== "build" });
         await optimizeImages(dir.output);
     });
 
