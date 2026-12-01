@@ -36,9 +36,13 @@ retried first, and "too many requests" waits for CocoScout's limit to reset
 `COCOSCOUT_OPTIONAL=1` for that build. `npm run dev` never stops for this.
 
 Every build publishes what it read at `/cocoscout-sync.json`: how many shows
-link to CocoScout, how many followed it, and why any did not.
+link to CocoScout, how many followed it, why any did not, and how many
+requests it took.
 
-CocoScout allows one address 300 requests every five minutes and a build
-makes about 70, so don't run builds against the live CocoScout over and over
-from one place. `COCOSCOUT_ORIGIN=http://localhost:3000` builds against a
-local one.
+The build reads every show from one CocoScout file,
+`/tickets/embed/starsandgarters.json`, so it normally makes one request (plus
+one poster download per show). A show that file doesn't list is asked about on
+its own. CocoScout allows one address 300 requests every five minutes, so
+don't run builds against the live CocoScout over and over from one place.
+`COCOSCOUT_ORIGIN=http://localhost:3000` builds against a local one, and
+`COCOSCOUT_BOX_OFFICE` names a different box office.
