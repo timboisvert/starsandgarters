@@ -282,6 +282,7 @@
     },
     {
       "slug": "burly-oke",
+      "keepSiteCopy": ["poster"],
       "title": "Burly-oke!",
       "tagline": "You sing, we dance.",
       "poster": "burlyoke.png",
@@ -734,6 +735,7 @@
     },
     {
       "slug": "the-incredibly-serious-stand-up-hour",
+      "keepSiteCopy": ["poster"],
       "title": "The Incredibly Serious Stand Up Hour",
       "tagline": "Cutting-edge comedy. 2/2 doctors recommended.",
       "poster": "incrediblyserious.png",
@@ -1016,6 +1018,7 @@
     },
     {
       "slug": "nye-spectacular-spectacular",
+      "keepSiteCopy": ["poster"],
       "title": "2nd Annual New Year's Eve Spectacular! Spectacular!",
       "tagline": "Chicago's glamorous New Year's Eve party",
       "poster": "nye-2026.png",
