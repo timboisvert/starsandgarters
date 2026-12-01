@@ -42,6 +42,7 @@ collections:
               - { name: ticketUrl, label: Ticket URL (optional), widget: string, required: false }
               - { name: freeAtDoor, label: Free at the door, widget: boolean, required: false, default: false }
               - { name: description, label: Description (optional), widget: text, required: false }
+              - { name: keepSiteCopy, label: Keep the site's copy of, widget: select, multiple: true, options: ["description", "tagline", "poster"], required: false, hint: "When CocoScout has a poster, tagline or description for this one date, the site uses it. Pick any the site should keep its own version of." }
 
       - name: closures
         label: Theater Closures

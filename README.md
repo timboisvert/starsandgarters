@@ -29,6 +29,12 @@ The copy in `shows.json` is the fallback: it is used when CocoScout has nothing
 for a field, and for any field listed in the show's `keepSiteCopy`, e.g.
 `"keepSiteCopy": ["description", "poster"]`. See `lib/cocoscout.js`.
 
+One date can have its own art and words. When a date in CocoScout has its own
+poster, tagline or description, the event in `content/events.json` on that day
+(and at that time, when the show plays twice a day) uses them. An event can
+pin fields with `keepSiteCopy` the same way a show does. A date with nothing
+of its own in CocoScout changes nothing on the site.
+
 If CocoScout can't be read at all (it is down, times out, or says too many
 requests), the build stops and the last good site stays up. A brief hiccup is
 retried first, and "too many requests" waits for CocoScout's limit to reset
