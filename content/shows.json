@@ -763,7 +763,7 @@
       "title": "Party's Here",
       "tagline": "A Reality TV Stand-up Comedy Show",
       "poster": "partyshere.png",
-      "ticketUrl": "https://www.tickettailor.com/events/starsgarters/2332909",
+      "ticketUrl": "https://cocoscout.com/t/45M4G",
       "buttonText": "Buy Tickets",
       "price": null,
       "room": null,
@@ -1021,6 +1021,30 @@
       "description": "Kid-Prov! is a live improv comedy show performed by our professional comedians, the BABS Babes from BABS Comedy Club. Kids participate by shouting out fun suggestions from their seats, and sometimes we even invite some little volunteers onstage to help us out. The result? A fast-paced, genuinely funny show designed for kids and enjoyable for parents, too! Highly recommended for ages 4–12, and parents can enjoy drinks from our bar during the show!\n\nShow run time is approximately 75 minutes including a brief intermission.\n\nThis show is suitable (and funny!) for All Ages.\n\nNote: A parent or guardian must be present with their children for this show :)",
       "isIndex": true,
       "familySaturday": true
+    },
+    {
+      "slug": "ringless-sisters-circus",
+      "title": "Ringless Sisters Circus",
+      "tagline": "Clown Burlesque Revue",
+      "poster": "ringless-sisters-circus.jpg",
+      "ticketUrl": "https://cocoscout.com/t/JVNDW",
+      "buttonText": "Buy Tickets",
+      "price": null,
+      "room": null,
+      "description": "A Clown-Burlesque/Variety Revue, showcasing the best DIY talent this city has to offer.\n\nFEATURING\nKeg Star\nTallulah Teasemore\nClambotron\nGabby Gabe\nCollin Advance\nEmily Arthur\nSAPPHIRE RAE\n& More",
+      "isIndex": true
+    },
+    {
+      "slug": "the-situationist-superstar-factory",
+      "title": "The Situationist Superstar Factory",
+      "tagline": "Music! Movies! Dancing!",
+      "poster": "situationist-superstar-factory.jpg",
+      "ticketUrl": "https://cocoscout.com/t/RZ116",
+      "buttonText": "Buy Tickets",
+      "price": null,
+      "room": null,
+      "description": "\"THE SITUATIONIST SUPERSTAR FACTORY\" Q&A -\n\nQ: WHAT IS IT?\nA: \"The Situationist Superstar Factory\" is a night that showcases the best of Chicago's independent musicians and artists in a unique, one-of-a-kind concert and variety show.\n\nQ: WHAT IS SITUATIONISM?\nA: Our lives are dominated by images and symbols. Situationists believe that true art comes from lived experiences (a.k.a. SITUATIONS).\n\nQ: WHO ARE THE SITUATIONIST SUPERSTARS?\nA: Everyone that takes part in the situation is. The musicians, the artists, the audience, and especially the bartender.\n\nQ: WHAT WILL HAPPEN IF I MISS IT?\nA: You will spend the rest of your life wondering.",
+      "isIndex": true
     }
   ]
 }

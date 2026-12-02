@@ -1445,6 +1445,11 @@
     },
     {
       "date": "2026-12-11",
+      "time": "7:00 PM",
+      "show": "ringless-sisters-circus"
+    },
+    {
+      "date": "2026-12-11",
       "time": "9:00 PM",
       "show": "a-random-memory"
     },
@@ -1641,6 +1646,11 @@
       "date": "2027-01-09",
       "time": "11:00 AM",
       "show": "the-magic-toybox"
+    },
+    {
+      "date": "2027-01-15",
+      "time": "8:00 PM",
+      "show": "the-situationist-superstar-factory"
     },
     {
       "date": "2027-01-15",
