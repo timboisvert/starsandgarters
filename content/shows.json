@@ -779,8 +779,9 @@
       "buttonText": "Buy Tickets",
       "price": null,
       "room": "Rouge Room",
-      "description": "Welcome to the SPOOKIEST comedy show in Chicago! GOOFBUMPS is the Unauthorized Parody Show created by the biggest Goosebumps nerd of all time! Comedian Matt Neff invites you on a terrifying trip through 90s nostalgia as he spoils EVERY Goosebumps book in one hour. Join us for an evening of spooky sing-alongs, monster puppet fights, and the most frightening game of Smash or Pass! Viewer Beware...We're spoiling all the scares!",
-      "isIndex": true
+      "description": "Get ready for the SPOOKIEST comedy show in Chicago! GOOFBUMPS is the Unauthorized Parody Show created by the biggest Goosebumps nerd of all time! Comedian Matt Neff invites you on a terrifying trip through 90s nostalgia as he spoils 60 Goosebumps books in 60 minutes. Join us for an hour of spooky sing-alongs, terrifying trivia games, and petrifying puppet fights that's fun for the whole family! Viewer Beware...We're spoiling all the scares!",
+      "isIndex": true,
+      "familySaturday": true
     },
     {
       "slug": "esprit",

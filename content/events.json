@@ -1663,6 +1663,11 @@
       "show": "the-magic-toybox"
     },
     {
+      "date": "2027-01-16",
+      "time": "1:00 PM",
+      "show": "goofbumps"
+    },
+    {
       "date": "2027-01-21",
       "time": "7:00 PM",
       "show": "masterminds"
@@ -1740,6 +1745,11 @@
       "show": "the-magic-toybox"
     },
     {
+      "date": "2027-02-20",
+      "time": "1:00 PM",
+      "show": "goofbumps"
+    },
+    {
       "date": "2027-02-26",
       "time": "7:00 PM",
       "show": "i-never-do-this-but"
@@ -1794,6 +1804,11 @@
       "date": "2027-03-20",
       "time": "11:00 AM",
       "show": "the-magic-toybox"
+    },
+    {
+      "date": "2027-03-20",
+      "time": "1:00 PM",
+      "show": "goofbumps"
     },
     {
       "date": "2027-03-26",
@@ -1858,6 +1873,11 @@
       "show": "the-magic-toybox"
     },
     {
+      "date": "2027-04-17",
+      "time": "1:00 PM",
+      "show": "goofbumps"
+    },
+    {
       "date": "2027-04-23",
       "time": "9:00 PM",
       "show": "inevitable"
@@ -1904,6 +1924,11 @@
       "show": "the-magic-toybox"
     },
     {
+      "date": "2027-05-15",
+      "time": "1:00 PM",
+      "show": "goofbumps"
+    },
+    {
       "date": "2027-05-20",
       "time": "7:00 PM",
       "show": "masterminds"
@@ -1938,6 +1963,11 @@
       "date": "2027-06-17",
       "time": "7:00 PM",
       "show": "masterminds"
+    },
+    {
+      "date": "2027-06-19",
+      "time": "1:00 PM",
+      "show": "goofbumps"
     },
     {
       "date": "2027-06-26",
