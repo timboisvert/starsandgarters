@@ -2,7 +2,7 @@ import sharp from "sharp";
 import { readdirSync, statSync, mkdirSync, existsSync } from "node:fs";
 import path from "node:path";
 import { webpName } from "./lib/posters.js";
-import { refresh as refreshCocoscout } from "./lib/cocoscout.js";
+import { refresh as refreshCocoscout, ORIGIN as COCOSCOUT_ORIGIN } from "./lib/cocoscout.js";
 
 // Full-size posters (2-4 MB each) were burning through Vercel's bandwidth
 // allowance. Instead of passthrough-copying them, convert each to a resized
@@ -608,6 +608,18 @@ export default function (eleventyConfig) {
                 pagesBySlug.get(slug).push(event);
             }
 
+            // Where a night's tickets are: its own link, or, for a date
+            // CocoScout sells, the show's CocoScout page on that date.
+            const onCocoscout = (url) => /cocoscout\.com\/(t|tickets)\//i.test(url || "");
+            const ticketLink = (e) => {
+                if (e.freeAtDoor) return null;
+                if (e.ticketUrl) return e.ticketUrl;
+                if (e.cocoscout && onCocoscout(show.ticketUrl)) {
+                    return `${COCOSCOUT_ORIGIN}/tickets/${e.cocoscout.org}/${e.cocoscout.page}?date=${e.cocoscout.date}`;
+                }
+                return show.ticketUrl;
+            };
+
             for (const [slug, slugEvents] of pagesBySlug) {
                 slugEvents.sort((a, b) => a.date.localeCompare(b.date));
                 const event = slugEvents[0];
@@ -619,7 +631,10 @@ export default function (eleventyConfig) {
                     title: formatEventTitle(event, show),
                     shortTitle: event.title,
                     poster: event.poster || show.poster,
-                    ticketUrl: event.freeAtDoor ? null : (event.ticketUrl || show.ticketUrl),
+                    ticketUrl: ticketLink(event),
+                    // Sold on CocoScout: the page's ticket buttons open
+                    // CocoScout's checkout over the page (event.njk).
+                    cocoscoutTickets: slugEvents.some(e => onCocoscout(ticketLink(e))),
                     freeAtDoor: event.freeAtDoor || false,
                     date: event.date,
                     time: event.time,
@@ -627,7 +642,7 @@ export default function (eleventyConfig) {
                     dates: slugEvents.map(e => ({
                         date: e.date,
                         time: e.time,
-                        ticketUrl: e.freeAtDoor ? null : (e.ticketUrl || show.ticketUrl),
+                        ticketUrl: ticketLink(e),
                         freeAtDoor: e.freeAtDoor || false
                     }))
                 });

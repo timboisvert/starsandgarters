@@ -28,7 +28,15 @@ eleventyComputed:
         </div>
         {%- endif %}
 
-        <div class="flex-1">
+        {#- Sold on CocoScout: the ticket buttons below stay our own links, and
+            CocoScout's embed.js opens its checkout over the page when one is
+            clicked. They work as plain links until it loads, and if it can't. -#}
+        {%- if eventPage.cocoscoutTickets %}
+        <script src="{{ cocoscoutOrigin }}/tickets/embed.js" async></script>
+        {%- endif %}
+        <div class="flex-1"
+            {%- if eventPage.cocoscoutTickets %} data-cocoscout-tickets="starsandgarters" data-view="link"
+            data-background-color="#171717" data-button-color="#ffffff" data-heading-color="#ffffff" data-text-color="#a3a3a3"{% endif %}>
             <p class="font-inter text-sm text-neutral-400 uppercase tracking-wide mb-2">
                 <a href="/show/{{ eventPage.show.slug }}/" class="hover:text-white">{{ eventPage.show.title }}</a>
             </p>
