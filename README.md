@@ -35,6 +35,17 @@ poster, tagline or description, the event in `content/events.json` on that day
 pin fields with `keepSiteCopy` the same way a show does. A date with nothing
 of its own in CocoScout changes nothing on the site.
 
+The calendar and homepage take these shows' coming dates from CocoScout too.
+A date added in CocoScout appears on the next build without being added to
+`content/events.json`, a date CocoScout no longer lists (canceled, moved, or
+taken off sale) comes off, and a date's time is CocoScout's. `events.json`
+still holds every other show's dates, past dates, and what one night has that
+CocoScout doesn't: its title here, a page of its own, pinned art or words. An
+event stays even though CocoScout doesn't list it when it is free at the
+door, has a ticket link somewhere else, or says `"keepOnSite": true`. Each
+build lists what it added, took off and retimed in its log and in
+`/cocoscout-sync.json`.
+
 If CocoScout can't be read at all (it is down, times out, or says too many
 requests), the build stops and the last good site stays up. A brief hiccup is
 retried first, and "too many requests" waits for CocoScout's limit to reset

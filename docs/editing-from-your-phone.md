@@ -39,6 +39,10 @@ Closures) and **Catalog** (Shows).
 - For a show sold on CocoScout, the description, tagline and poster come from
   CocoScout. Change them there and the site follows. To have the site keep its
   own version of one, pick it under **Keep the site's copy of**.
+- For a show sold on CocoScout, the dates come from CocoScout too. Add, move
+  or cancel a date there and the calendar and homepage follow; you don't need
+  to add it here. A date you add here that CocoScout doesn't list won't show
+  unless you turn on **Keep on the site**.
 
 ### Add a brand-new show
 - A new show needs **two** parts:
