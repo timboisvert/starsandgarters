@@ -166,7 +166,8 @@ eleventyComputed:
             </div>
             {%- endif %}
 
-            {%- if show.isIndex %}
+            {#- A show sold on CocoScout always lists its coming dates here. -#}
+            {%- if show.isIndex or cs %}
             {%- if cs %}
             <div class="mt-8">
                 <h2 class="font-oswald text-2xl uppercase mb-4">Upcoming Shows</h2>
