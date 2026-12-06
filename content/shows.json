@@ -1046,6 +1046,18 @@
       "room": null,
       "description": "\"THE SITUATIONIST SUPERSTAR FACTORY\" Q&A -\n\nQ: WHAT IS IT?\nA: \"The Situationist Superstar Factory\" is a night that showcases the best of Chicago's independent musicians and artists in a unique, one-of-a-kind concert and variety show.\n\nQ: WHAT IS SITUATIONISM?\nA: Our lives are dominated by images and symbols. Situationists believe that true art comes from lived experiences (a.k.a. SITUATIONS).\n\nQ: WHO ARE THE SITUATIONIST SUPERSTARS?\nA: Everyone that takes part in the situation is. The musicians, the artists, the audience, and especially the bartender.\n\nQ: WHAT WILL HAPPEN IF I MISS IT?\nA: You will spend the rest of your life wondering.",
       "isIndex": true
+    },
+    {
+      "slug": "creature-feature",
+      "title": "Creature Feature",
+      "tagline": "A late night monster movie fright!",
+      "poster": "creature-feature.jpg",
+      "ticketUrl": "https://cocoscout.com/t/O0V4K",
+      "buttonText": "Buy Tickets",
+      "price": null,
+      "room": null,
+      "description": "A Late-Night Monster Movie style improv show where a ghoulish host tries to find the most evil movie ever made. Join us as our undead improvisers attempt to re-create the movie from a handful of clips, all while having never watched the film!",
+      "isIndex": true
     }
   ]
 }
