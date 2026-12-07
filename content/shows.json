@@ -1058,6 +1058,18 @@
       "room": null,
       "description": "A Late-Night Monster Movie style improv show where a ghoulish host tries to find the most evil movie ever made. Join us as our undead improvisers attempt to re-create the movie from a handful of clips, all while having never watched the film!",
       "isIndex": true
+    },
+    {
+      "slug": "bootleg",
+      "title": "Bootleg",
+      "tagline": "An improvised version of a movie the audience picks",
+      "poster": "bootleg.jpg",
+      "ticketUrl": "https://cocoscout.com/t/MG5XJ",
+      "buttonText": "Buy Tickets",
+      "price": null,
+      "room": null,
+      "description": "BOOTLEG is a long-form narrative improvised piece that is based upon the suggestion of a movie from the audience. Be prepared to see tragedy, adventure, betrayal, epics, romance, and comedy through the recreation of the movie in a version that hasn\u2019t been done before, and won\u2019t be done again.",
+      "isIndex": true
     }
   ]
 }
