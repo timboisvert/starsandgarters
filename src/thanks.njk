@@ -1,0 +1,23 @@
+---
+title: Thanks
+layout: base.njk
+permalink: /thanks/
+eleventyExcludeFromCollections: true
+eleventyComputed:
+  meta:
+    description: "Your message to Stars & Garters was sent."
+    robots: "noindex,follow"
+    image: "{{ site.logo }}"
+    url: "{{ site.url }}/thanks/"
+    ogType: "website"
+---
+
+{#- Where a form goes after it is sent (the form's _next field, see booking.njk). -#}
+<div class="text-center py-16">
+    <h1 class="font-oswald text-5xl uppercase mb-4">Thanks</h1>
+    <p class="font-inter text-xl text-neutral-300 max-w-2xl mx-auto mb-10">We got your message and will get back to you within 48 hours.</p>
+    <div class="flex flex-wrap justify-center gap-4">
+        <a href="/" class="inline-block bg-white text-black font-inter font-semibold px-8 py-4 hover:bg-neutral-200 transition-colors">See What's Showing</a>
+        <a href="/calendar/" class="inline-block border border-white px-8 py-4 font-inter hover:bg-white hover:text-black transition-colors">View the Calendar</a>
+    </div>
+</div>
