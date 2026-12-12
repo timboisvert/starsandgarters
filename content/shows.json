@@ -1082,6 +1082,18 @@
       "room": null,
       "description": "Welcome home,\nIf These Walls Could Talk, a 50-minute sketch show that takes our potential buyers (the audience) on a tour of the history of a single home. Through each door is a scene of chaos and hilarity of years gone by. It may have housed many different families, fraternities, and friends throughout the years, but to all of them, it was home.",
       "isIndex": true
+    },
+    {
+      "slug": "hee-haw-see-saw",
+      "title": "Hee-Haw See-Saw",
+      "tagline": "Laugh your ass off",
+      "poster": "hee-haw-see-saw.jpg",
+      "ticketUrl": "https://cocoscout.com/t/P9IPZ",
+      "buttonText": "Buy Tickets",
+      "price": null,
+      "room": null,
+      "description": "Chicago\u2019s BEST alternative stand-up & comedy showcase! Featuring the freshest and funniest comics the Midwest has to offer! Hosted by Darrell Monti.",
+      "isIndex": true
     }
   ]
 }
