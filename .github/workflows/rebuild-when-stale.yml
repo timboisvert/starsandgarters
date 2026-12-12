@@ -1,0 +1,38 @@
+name: Rebuild when CocoScout has changed
+
+# Backup for CocoScout's webhook. Every hour this checks whether
+# CocoScout's list of shows still matches the one the live site was built
+# from, and starts a Vercel build when it doesn't. Most runs find nothing to
+# do. See .github/scripts/rebuild-when-stale.sh.
+#
+# Needs one repository secret, VERCEL_DEPLOY_HOOK_URL: the deploy hook from
+# Vercel (Project Settings > Git > Deploy Hooks), the same address CocoScout's
+# webhook calls. Without it a stale site fails this workflow instead of
+# rebuilding, and GitHub emails about the failure.
+
+on:
+  schedule:
+    # Hourly, off the top of the hour, when GitHub's schedule runs late. A site
+    # that can't rebuild gets at most 24 tries a day this way.
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: rebuild-when-stale
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github/scripts
+      - name: Compare the live site with CocoScout
+        env:
+          VERCEL_DEPLOY_HOOK_URL: ${{ secrets.VERCEL_DEPLOY_HOOK_URL }}
+        run: bash .github/scripts/rebuild-when-stale.sh
