@@ -1094,6 +1094,18 @@
       "room": null,
       "description": "Chicago\u2019s BEST alternative stand-up & comedy showcase! Featuring the freshest and funniest comics the Midwest has to offer! Hosted by Darrell Monti.",
       "isIndex": true
+    },
+    {
+      "slug": "the-dickey-show",
+      "title": "The Dickey Show",
+      "tagline": "Chicago\u2019s own late night comedy show that\u2019s not for everyone",
+      "poster": "the-dickey-show.jpg",
+      "ticketUrl": "https://cocoscout.com/t/HCMQ6",
+      "buttonText": "Buy Tickets",
+      "price": null,
+      "room": null,
+      "description": "Live from Chicago, hosted selflessly by standup comedian Carolyn Dickey.",
+      "isIndex": true
     }
   ]
 }
