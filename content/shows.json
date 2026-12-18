@@ -1106,6 +1106,18 @@
       "room": null,
       "description": "Live from Chicago, hosted selflessly by standup comedian Carolyn Dickey.",
       "isIndex": true
+    },
+    {
+      "slug": "rage-against-the-manchine",
+      "title": "Rage Against The Ma(n)chine",
+      "tagline": "All the rage, none of the fragile masculinity",
+      "poster": "rage-against-the-manchine.jpg",
+      "ticketUrl": "https://cocoscout.com/t/VDCZP",
+      "buttonText": "Buy Tickets",
+      "price": null,
+      "room": null,
+      "description": "90 minute showcase for femme, nonbinary, and queer comics to reclaim their space and rage against the patriarchal systems that have bled into the comedy industry. Rage Against the Ma(n)chine encourages voices of the marginalized community while they use humor and cleverness to bring light to what can feel like a dark world.",
+      "isIndex": true
     }
   ]
 }
