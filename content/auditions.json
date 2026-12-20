@@ -35,5 +35,15 @@
     "signupUrl": "https://www.cocoscout.com/a/AQUI1",
     "buttonText": "Submit Video Audition",
     "deadline": null
+  },
+  {
+    "slug": "comic-tease",
+    "title": "Comic-Tease!",
+    "description": "Comic-Tease! is a new stand-up comedy and burlesque show on the Main Stage. This casting cycle covers the Friday 9 PM shows on March 12, March 26, April 9, May 7 and May 28. Stand-up comedians get a $25 guarantee for one set plus tips; burlesque performers get a $75 guarantee for one act plus a share of the cash tips. All performers must be 18 or older.",
+    "poster": "comic-tease.jpg",
+    "signupUrl": "https://www.cocoscout.com/a/QAMLM",
+    "buttonText": "Submit Video Audition",
+    "deadline": null,
+    "deadlineNote": "Casting for March to May 2027 shows"
   }
 ]

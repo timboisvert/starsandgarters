@@ -1118,6 +1118,21 @@
       "room": null,
       "description": "90 minute showcase for femme, nonbinary, and queer comics to reclaim their space and rage against the patriarchal systems that have bled into the comedy industry. Rage Against the Ma(n)chine encourages voices of the marginalized community while they use humor and cleverness to bring light to what can feel like a dark world.",
       "isIndex": true
+    },
+    {
+      "slug": "comic-tease",
+      "title": "Comic-Tease!",
+      "tagline": "A Stand-Up Comedy and Burlesque Show!",
+      "poster": "comic-tease.jpg",
+      "ticketUrl": "https://cocoscout.com/t/RKTNE",
+      "buttonText": "Buy Tickets",
+      "price": null,
+      "room": null,
+      "description": "Comic Tease is a Stand-Up Comedy and Burlesque Show! A night of combining the quick wits of comic with the glamour of the burlesque tease, this show brings together two art forms that are sure to entertain.\n\nEach Comic-Tease show incorporates a different mixture of local stand-up comedians and burlesque performers. Whether you are a fan of comedy, burlesque, or looking for a night out of laughter, blushing, light-heartedness, or razzle-dazzle, this show has something for everyone looking to have a fun night out!",
+      "landingPages": [
+        "burlesque"
+      ],
+      "isIndex": true
     }
   ]
 }
