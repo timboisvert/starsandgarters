@@ -1133,6 +1133,18 @@
         "burlesque"
       ],
       "isIndex": true
+    },
+    {
+      "slug": "thots-and-prayers",
+      "title": "Thots & Prayers",
+      "tagline": "A Variety of Sins",
+      "poster": "thots-and-prayers.jpg",
+      "ticketUrl": "https://cocoscout.com/t/A0H8G",
+      "buttonText": "Buy Tickets",
+      "price": null,
+      "room": null,
+      "description": "Ex-religious inspired, irreverent, recurring drag & variety show series. Brought to you by a revolving cast from all religious backgrounds. Our resident hosts Brick 'Em Young, Dyslexia, and Euthanasia will provide an array of performances, activities, and opportunities to connect.",
+      "isIndex": true
     }
   ]
 }
