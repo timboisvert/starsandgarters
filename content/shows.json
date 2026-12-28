@@ -292,14 +292,14 @@
     {
       "slug": "date-night-live",
       "title": "Date Night: Live",
-      "tagline": "July 31 -- Two shows!",
+      "tagline": "A First Date - Live!",
       "poster": "datenightlive.jpg",
-      "ticketUrl": "https://www.eventbrite.com/e/date-night-live-tickets-1991120277349",
+      "ticketUrl": "https://cocoscout.com/t/I6MZG",
       "buttonText": "Buy Tickets",
       "price": null,
       "room": null,
-      "showAllEvents": true,
-      "description": "First dates are awkward enough… let's put them on stage!\n\nOn this evening, at the romantic Stars & Garters, two singles will meet for the first time. Watch them fall in love… unless they don't! 3 rounds, 2 singles, 1 epic first date."
+      "description": "First dates are awkward enough… let's put them on stage!\n\nOn this evening, at the romantic Stars & Garters, two singles will meet for the first time. Watch them fall in love… unless they don't! 3 rounds, 2 singles, 1 epic first date.",
+      "isIndex": true
     },
     {
       "slug": "the-gap",
