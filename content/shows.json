@@ -1145,6 +1145,18 @@
       "room": null,
       "description": "Ex-religious inspired, irreverent, recurring drag & variety show series. Brought to you by a revolving cast from all religious backgrounds. Our resident hosts Brick 'Em Young, Dyslexia, and Euthanasia will provide an array of performances, activities, and opportunities to connect.",
       "isIndex": true
+    },
+    {
+      "slug": "first-wave-misandry",
+      "title": "First-Wave Misandry",
+      "tagline": "Introducing first-wave misandry, a new movement",
+      "poster": "first-wave-misandry.jpg",
+      "ticketUrl": "https://cocoscout.com/t/8FJ43",
+      "buttonText": "Buy Tickets",
+      "price": null,
+      "room": null,
+      "description": "Instead of fifth-wave feminism, First-Wave Misandry is a new all-arts variety centering Black, brown, and queer femme performers and celebrating and inspired by any and all interpretations of 'misandry' in the form of a committee hearing. First-wave misandry platforms all artists of all kinds whose work focuses on championing women and dismantling the patriarchy.",
+      "isIndex": true
     }
   ]
 }
